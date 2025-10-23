@@ -398,4 +398,4 @@ docs = ["furo (==2025.7.19)", "pyenchant (==3.2.2)", "sphinx (==8.2.3)", "sphinx
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.13"
-content-hash = "1ddd3ad8aa463a5e02832d30415748c8aa6d2d61d5bbe49930fc7c1e46951da2"
+content-hash = "ab26c4b6980ee4da64b74447dc76f1f8a858b39d77fd0ded75b4fb4c9725d9ed"
